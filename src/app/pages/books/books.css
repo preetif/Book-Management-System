@@ -1,0 +1,49 @@
+.container {
+  padding: 30px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 25px;
+  color: #333;
+}
+
+/* Card Layout */
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Card Style */
+.book-card {
+  width: 280px;
+  padding: 18px;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: left;
+  transition: 0.3s ease;
+}
+
+.book-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+}
+
+.book-card h3 {
+  color: #ff6f61;
+  margin-bottom: 10px;
+}
+
+.book-card p {
+  margin: 6px 0;
+  color: #444;
+}
+
+.quantity {
+  font-weight: bold;
+  color: green;
+}
