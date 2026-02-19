@@ -9,5 +9,5 @@ export const routes: Routes = [
     {path: 'home', component: Home},
     {path: 'about', component: About},
     {path: 'books', component: Books},
-     {path: 'add-books', component: AddBooks},
+     {path: 'add-book', component: AddBooks},
 ];
