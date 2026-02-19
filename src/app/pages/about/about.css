@@ -1,0 +1,166 @@
+/* ================= HERO ================= */
+
+.about-hero {
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  padding: 100px 20px;
+  text-align: center;
+  color: white;
+}
+
+.about-hero h1 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.about-hero p {
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+/* ================= ABOUT SECTION ================= */
+
+.about-section {
+  padding: 100px 20px;
+  background: #f4f7fb;
+}
+
+.about-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1100px;
+  margin: auto;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.about-image img {
+  width: 300px;
+  animation: float 4s ease-in-out infinite;
+}
+
+.about-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.about-text h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #1e3c72;
+}
+
+.about-text p {
+  margin-bottom: 15px;
+  line-height: 1.7;
+  color: #555;
+}
+
+/* Floating animation */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0px); }
+}
+
+/* ================= MISSION VISION ================= */
+
+.mission-vision {
+  background: white;
+  padding: 100px 20px;
+}
+
+.mv-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  max-width: 1000px;
+  margin: auto;
+  flex-wrap: wrap;
+}
+
+.mv-card {
+  background: #f4f7fb;
+  padding: 40px 30px;
+  width: 350px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+}
+
+.mv-card:hover {
+  transform: translateY(-10px);
+}
+
+.mv-card h3 {
+  margin-bottom: 20px;
+  color: #1e3c72;
+}
+
+.mv-card p {
+  color: #555;
+  line-height: 1.6;
+}
+
+/* ================= TEAM ================= */
+
+.team {
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  text-align: center;
+  color: white;
+}
+
+.section-title {
+  font-size: 34px;
+  margin-bottom: 50px;
+}
+
+.team-card {
+  background: white;
+  color: #333;
+  width: 300px;
+  margin: auto;
+  padding: 40px 20px;
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+}
+
+.team-card img {
+  width: 120px;
+  margin-bottom: 20px;
+}
+
+.team-card h3 {
+  margin-bottom: 10px;
+  color: #1e3c72;
+}
+
+.team-card p {
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.team-card span {
+  font-size: 14px;
+  color: #777;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+  .about-hero h1 {
+    font-size: 32px;
+  }
+
+  .about-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .mv-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
