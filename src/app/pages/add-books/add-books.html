@@ -1,1 +1,49 @@
 
+<div class="form-container">
+  <h2>Add New Book</h2>
+
+  <form (ngSubmit)="addBook()" #bookForm="ngForm">
+
+    <input 
+      type="text"
+      name="title"
+      placeholder="Book Title"
+      [(ngModel)]="book.title"
+      required>
+
+    <input 
+      type="text"
+      name="author"
+      placeholder="Author Name"
+      [(ngModel)]="book.author"
+      required>
+
+    <input 
+      type="text"
+      name="isbn"
+      placeholder="ISBN Number"
+      [(ngModel)]="book.isbn"
+      required>
+
+    <input 
+      type="text"
+      name="publisher"
+      placeholder="Publisher"
+      [(ngModel)]="book.publisher">
+
+    <input 
+      type="text"
+      name="category"
+      placeholder="Category"
+      [(ngModel)]="book.category">
+
+    <input 
+      type="number"
+      name="availableQuantity"
+      placeholder="Available Quantity"
+      [(ngModel)]="book.availableQuantity">
+
+    <button type="submit">Add Book</button>
+
+  </form>
+</div>
